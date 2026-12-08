@@ -1,5 +1,7 @@
-# Kunal Kushwaha
+# ECO-SYS Edge Compute Orchestrator
 
-![ Kunal Kushwaha ](https://github.com/kunal-kushwaha.png?size=200)
+**Domain:** Cloud and system architecture
 
-GitHub profile: https://github.com/kunal-kushwaha
+**Project concept:** Define modular service boundaries, API contracts, event flows, observability, and deployment patterns.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
