@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-edge-compute-orchestrator",
+  "iv": "kfBDVpeDDwAcUNTG",
+  "authTag": "qsQb4OzJrRc8fRA_zhkGaA",
+  "ciphertext": "kAlR6ahxxm_N0FUTtrCn2CbBNG5CBh3SWlSG9aGRMCvI5GcPLTDR-70uO9nGUplAD0LTn5vj4d-Q8Qc579XOcaJHHsliXEJYWZg6LbNL27s5jyNrIuc-Tz2-AX92RzZkFguqrd4hD9ELTl6vs-zA59lZXcMAhCZIRBb_ZITzcO025z_jGMz_o0z_uVuboWqYZe9Rr3Vw1fcn5RfWuVyn_cKNtu7cHdMrh2bh5PW6PIyvIEBkio5YcZk4wQwxoHDTkxnKSJjyyOtqisdPqCt7FhejBo1S5kk8d_bb333vdE365ZqgIn2OMuM1KYb_e5myo_ZS8uvPnty2GoDBg4ruhz2Wm9gUPQL8g2MydvYLC3VBqqBoOPUqUE-Bp1_el550_2wwqM6kFWWWvF8_ZtmjLjluEuMWaGJwdwkgds7ry1jvdaBgDwLCcTlXv61s-X6mQ7_ISK8BmPafZBNyfqNfjwuJqBEVoH-31mLY-wE1NR70kBz_DjAGhkEgxMaV4AYxTGqlwdI68z9MEhTsQoxw1Ln2rgJJum2UjpmMRa_Gprwe5BiTRODtIM8d9RyzzOMmmeA5iY1FwAPKj5JTZBvH3VUZkOioVLsS8WUOl422mJ-DzTOoh59yTTBv0JDUex0VYTSXs_KwxUcPHBQMMSSEPg18c_H15cXD9w-GRM2_ytKIAMBSTQ9YhIH1zg6QEQTcYqdHGQWRwkFuTrooMBwOUer9HUWDlin2pMleGVYLkk8rh470YPYWmHcxRwvi0QF76eYWcNt69sHnbVRKJw",
+  "encryptedAt": "2026-12-11T06:34:10.423Z"
+}
