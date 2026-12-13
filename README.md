@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-edge-compute-orchestrator) | [README](https://github.com/simoouahbiGHALINOA/eco-edge-compute-orchestrator#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-edge-compute-orchestrator/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Edge Compute Orchestrator** - Edge Compute Orchestrator is an ECO-SYS project concept for Cloud and system architecture, documented in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-edge-compute-orchestrator/](https://simoouahbighalinoa.github.io/eco-edge-compute-orchestrator/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
