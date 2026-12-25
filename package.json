@@ -1,5 +1,5 @@
 {
-  "name": "eco-edge-compute-orchestrator",
+  "name": "@eco/edge-compute-orchestrator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
